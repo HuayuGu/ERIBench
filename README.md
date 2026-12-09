@@ -129,5 +129,13 @@ If this work is helpful, please kindly cite as:
   howpublished= {GitHub repository},
   url= {https://github.com/HuayuGu/ERIBench}
 }
+
+@article{gu2026eribench,
+  title   = {ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios},
+  author  = {Gu, Huayu and Xia, Menghan and Huang, Shaoli and Xuan, Wenjie and Liu, Juhua and Du, Bo},
+  journal = {arXiv preprint arXiv:2612.08034},
+  year    = {2026},
+  url     = {https://arxiv.org/abs/2612.08034}
+}
 ```
 
