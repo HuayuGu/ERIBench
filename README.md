@@ -1,10 +1,12 @@
+<div align="center">
+
 # ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.08034-b31b1b.svg)](https://arxiv.org/abs/2612.08034)
+
+</div>
+
 * **ERIBench:** the first comprehensive benchmark for Embodied Reference Interaction (ERI). It systematically evaluates the performance of MLLMs as ‘embodied brains’ across five key dimensions, covering 10 distinct tasks and 6,535 curated question-answer pairs.
-
-## Paper
-
-Read the paper: [ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios](./ERIBench.pdf).
 
 ## Dataset
 
